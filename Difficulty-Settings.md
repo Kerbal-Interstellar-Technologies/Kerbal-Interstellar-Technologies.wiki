@@ -16,7 +16,16 @@
 
 * The Multi-Mission RTG will not generate less than this % of the original mass size.
 
+## Extended Reactor Control
+
+* Reactors do not require a kerbal to shutdown
+* not yet: can be refueled
+* not yet: change fuel sources
+* not yet: others?
+
 # Cheat Settings
+
+The standard cheat menu also has a variety of effects on game play. 
 
 ## Ignore Max Temp
 

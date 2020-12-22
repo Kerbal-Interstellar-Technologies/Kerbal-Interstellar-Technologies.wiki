@@ -1,7 +1,7 @@
 **Allow Destructive Engines**
 
 * Prevents the Daedalus engine and the FusionECU2 derived engines from killing Kerbals from radiation poisoning
-* Allows the use of engines that otherwise would vaporize, poison, be a war crime on the entire planet, etc be used. **Caution:** Warranty void if Kerbin goes missing. Ever wanted to see what would happen if you used a Nuclear Salt Water Rocket as a launch vehicle? Now you can!
+* Allows the use of engines that otherwise would vaporize, poison, be a war crime on the entire planet, etc be used. Ever wanted to see what would happen if you used a Nuclear Salt Water Rocket as a launch vehicle? Now you can! **Caution:** Warranty void if Kerbin goes missing. 
 
 **Prevent Radioactive Decay**
 

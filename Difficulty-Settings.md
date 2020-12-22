@@ -29,9 +29,17 @@ The standard cheat menu also has a variety of effects on game play.
 
 ## Ignore Max Temp
 
+Ignoring Max Temp will have the effect of stopping the production of WasteHeat.
+
 ## Infinite Propellant
 
+Infinite Propellant will prevent the consumption of resources when using a propellant of any type (or reactor fuel).
+
 ## Infinite Energy
+
+Infinite Energy will give you ... infinite energy!
+
+
 
 
 

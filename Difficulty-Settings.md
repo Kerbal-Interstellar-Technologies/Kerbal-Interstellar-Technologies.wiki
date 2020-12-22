@@ -1,5 +1,3 @@
-# Difficulty Settings
-
 ## Allow Destructive Engines
 
 * Prevents the Daedalus engine and the FusionECU2 derived engines from killing Kerbals from radiation poisoning

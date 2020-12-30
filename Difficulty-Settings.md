@@ -39,6 +39,12 @@ Infinite Propellant will prevent the consumption of resources when using a prope
 
 Infinite Energy will give you ... infinite energy!
 
+## Unbreakable Joints
+
+Prevents parts from being damaged / decoupled / etc.
+
+
+
 
 
 
